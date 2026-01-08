@@ -11,7 +11,7 @@
 ## 🔧 Tech Stack
 
 * **Frontend:** React, React Native, JavaScript, HTML, CSS, Tailwind CSS
-* **Backend:** Node.js, Express.js, MongoDB (learning)
+* **Backend:** Node.js, Express.js, MongoDB
 * **Tools & Platforms:** GitHub, Firebase, REST APIs, JSON Server, Postman
 
 ---
